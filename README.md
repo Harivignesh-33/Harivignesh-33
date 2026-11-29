@@ -86,8 +86,7 @@
 
 ###
 <p>
-  <img height="30" src="https://img.shields.io/badge/Apple-MacBook_Air-555555?style=for-the-badge&logo=apple&logoColor=white"/>
-  <img height="30" src="https://img.shields.io/badge/Apple-M4-000000?style=for-the-badge&logo=apple&logoColor=white"/>
+  <img height="30" src="https://img.shields.io/badge/Apple-MacBook_Air_M4-000000?style=for-the-badge&logo=apple&logoColor=white"/>
   <img height="30" src="https://img.shields.io/badge/RAM-16GB-007AFF?style=for-the-badge"/>
   <img height="30" src="https://img.shields.io/badge/SSD-256GB-5856D6?style=for-the-badge"/>
   <img height="30" src="https://img.shields.io/badge/OS-macOS-000000?style=for-the-badge&logo=apple&logoColor=white"/>
