@@ -86,9 +86,11 @@
 
 ###
 <p>
-  <img height="30" src="https://img.shields.io/badge/Lenovo-V14_G2-ED1C24?style=for-the-badge&logo=lenovo&logoColor=white"/> 
-  <img height="30" src="https://img.shields.io/badge/NVIDIA-GTX1650-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/> 
-  <img height="30" src="https://img.shields.io/badge/Intel-i3_11th_Gen-0071C5?style=for-the-badge&logo=intel&logoColor=white"/>
+  <img height="30" src="https://img.shields.io/badge/Apple-MacBook_Air-555555?style=for-the-badge&logo=apple&logoColor=white"/>
+  <img height="30" src="https://img.shields.io/badge/Apple-M4-000000?style=for-the-badge&logo=apple&logoColor=white"/>
+  <img height="30" src="https://img.shields.io/badge/RAM-16GB-007AFF?style=for-the-badge"/>
+  <img height="30" src="https://img.shields.io/badge/SSD-256GB-5856D6?style=for-the-badge"/>
+  <img height="30" src="https://img.shields.io/badge/OS-macOS-000000?style=for-the-badge&logo=apple&logoColor=white"/>
 </p>
 
 
